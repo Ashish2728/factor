@@ -92,9 +92,7 @@
 }
 
 @media(max-width:600px) {
-    .switch {
-        flex-direction: column
-    }
+   
 
     .Fcalculator {
         padding: 16px
